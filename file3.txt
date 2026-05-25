@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 2025 has ended.
+=======
+2026 is starting.
+>>>>>>> bug-fix
